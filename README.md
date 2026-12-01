@@ -14,7 +14,7 @@
 
 ## 关于我
 
-- 🎓 毕业设计：**便携式网络安全应急演练一体机** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断，代码私有
+- 🎓 毕业设计：**[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断（私有）
 - 🪤 研究 **AI 渗透 agent 与反制它的蜜罐** —— [ArtexPot](https://github.com/lutherping/ArtexPot) 的部署与实验
 - 🌱 折腾 Android 内核、Termux 上的安全工具链、可离线交付的攻防环境
 - ⚠️ 这里的工具与文档仅用于**经授权的安全测试、攻防演练与教学研究**
@@ -24,13 +24,17 @@
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
 | **[GOST Studio](https://github.com/lutherping/gostgui)** | GOST v3 全功能可视化桌面工作台：27 种 Handler × 36 种 Listener，命令行与可视化双向互转 | Go · Wails · Vue 3 |
+| **[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** 🔒 | 4 网口工控机 + Proxmox VE：LVM-Thin 秒级克隆靶场、四色网口隔离、客户生产网三级硬熔断、离线驻场交付 | FastAPI · Vue 3 · Proxmox |
 | **[RenamerX](https://github.com/lutherping/RenamerX)** | 桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览 | Go · Wails · Vue 3 |
 | **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** | crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建 | Android · Kernel |
 | **[ncat-zh](https://github.com/lutherping/ncat-zh)** | Ncat 7.993SVN 中文汉化版：帮助、状态与错误提示全中文化，MinGW-w64 独立构建 | C · MinGW |
+| **[WebFace](https://github.com/lutherping/WebFace)** 🔒 | 人脸识别智能点名系统：人员档案、摄像头与 RTSP 流、实时点名、考勤统计、AI 辅助 | Django · DRF · Channels · Vue 3 |
 | **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** | 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程 | Termux · Shell |
 | **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** | Android 免 root 一键安装 Kali Nethunter | Shell |
 | **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** | Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹 | Python |
 | **[漏洞报告](https://github.com/lutherping/CVE)** | 医院管理系统未授权 SQL 注入（CWE-89） | 安全研究 |
+
+> 🔒 = 私有仓库，链接仅作索引，外部访问不可见。
 
 ## 联系
 
