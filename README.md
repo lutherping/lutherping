@@ -1,0 +1,41 @@
+# Hi, I'm Lutherping 👋
+
+**红队 · 攻防工具开发 · AI 安全**
+*Red team · offensive tooling · AI security*
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Proxmox](https://img.shields.io/badge/-Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## 关于我
+
+- 🔭 在做 **Z3r0** —— AI 原生红队工作台：专业 agent、Docker 沙箱、证据记录与可回放时间线
+- 🎓 毕业设计：**便携式网络安全应急演练一体机** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断，代码私有
+- 🪤 研究 **AI 渗透 agent 与反制它的蜜罐** —— [ArtexPot](https://github.com/lutherping/ArtexPot) 的部署与实验
+- 🌱 折腾 Android 内核、Termux 上的安全工具链、可离线交付的攻防环境
+- ⚠️ 这里的工具与文档仅用于**经授权的安全测试、攻防演练与教学研究**
+
+## 精选项目
+
+| 项目 | 说明 | 技术栈 |
+| --- | --- | --- |
+| **[Z3r0](https://github.com/lutherping/boom)** | AI 原生红队工作台：专业 agent、Docker 沙箱、证据记录、可回放时间线 | React · FastAPI · PostgreSQL |
+| **[RenamerX](https://github.com/lutherping/RenamerX)** | 桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览 | Go · Wails · Vue 3 |
+| **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** | crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建 | Android · Kernel |
+| **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** | 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程 | Termux · Shell |
+| **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** | Android 免 root 一键安装 Kali Nethunter | Shell |
+| **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** | Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹 | Python |
+| **[漏洞报告](https://github.com/lutherping/CVE)** | 医院管理系统未授权 SQL 注入（CWE-89） | 安全研究 |
+
+## 联系
+
+- 提 Issue 是最快的方式，重要的事请开一个新的 Issue 并 @ 我
+
+---
+
+<sub>本账号下所有工具、脚本与文档仅用于经授权的安全测试与安全研究。请勿用于任何未授权的系统。</sub>
