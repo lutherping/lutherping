@@ -14,7 +14,6 @@
 
 ## 关于我
 
-- 🔭 在做 **Z3r0** —— AI 原生红队工作台：专业 agent、Docker 沙箱、证据记录与可回放时间线
 - 🎓 毕业设计：**便携式网络安全应急演练一体机** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断，代码私有
 - 🪤 研究 **AI 渗透 agent 与反制它的蜜罐** —— [ArtexPot](https://github.com/lutherping/ArtexPot) 的部署与实验
 - 🌱 折腾 Android 内核、Termux 上的安全工具链、可离线交付的攻防环境
@@ -24,7 +23,6 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| **[Z3r0](https://github.com/lutherping/boom)** | AI 原生红队工作台：专业 agent、Docker 沙箱、证据记录、可回放时间线 | React · FastAPI · PostgreSQL |
 | **[RenamerX](https://github.com/lutherping/RenamerX)** | 桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览 | Go · Wails · Vue 3 |
 | **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** | crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建 | Android · Kernel |
 | **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** | 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程 | Termux · Shell |
