@@ -7,14 +7,18 @@
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/-Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ## 关于我
 
-- 🎓 毕业设计：**[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断（私有）
+- 🎓 毕业设计：**[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断
+- 🔥 毕业设计：**[焰途智引](https://github.com/lutherping/yantu-zhijin)** —— YOLOv5 火焰/烟雾识别 + 物联网传感器的智能火灾应急指挥系统
+- 🧪 开源项目：**[安全实验平台](https://github.com/lutherping/safety-experiment-platform)** —— Docker 在线靶场，学习模式 + 攻防演练 + 流量 AI 分析
 - 🪤 研究 **AI 渗透 agent 与反制它的蜜罐** —— [ArtexPot](https://github.com/lutherping/ArtexPot) 的部署与实验
 - 🌱 折腾 Android 内核、Termux 上的安全工具链、可离线交付的攻防环境
 - ⚠️ 这里的工具与文档仅用于**经授权的安全测试、攻防演练与教学研究**
@@ -24,7 +28,9 @@
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
 | **[GOST Studio](https://github.com/lutherping/gostgui)** | GOST v3 全功能可视化桌面工作台：27 种 Handler × 36 种 Listener，命令行与可视化双向互转 | Go · Wails · Vue 3 |
-| **[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** 🔒 | 4 网口工控机 + Proxmox VE：LVM-Thin 秒级克隆靶场、四色网口隔离、客户生产网三级硬熔断、离线驻场交付 | FastAPI · Vue 3 · Proxmox |
+| **[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** | 4 网口工控机 + Proxmox VE：LVM-Thin 秒级克隆靶场、四色网口隔离、客户生产网三级硬熔断、离线驻场交付 | FastAPI · Vue 3 · Proxmox |
+| **[焰途智引](https://github.com/lutherping/yantu-zhijin)** | 智能火灾应急指挥系统：YOLOv5 火焰/烟雾实时识别、传感器融合、楼层态势大屏、应急语音播报 | YOLOv5 · Flask · Vue 3 |
+| **[安全实验平台](https://github.com/lutherping/safety-experiment-platform)** | Docker 在线靶场：DVWA / SQLi-Labs / Log4Shell 一键拉起，学习模式 + 攻防演练 + flag 判分 + 流量 AI 分析 | Vue 3 · PHP · Docker |
 | **[RenamerX](https://github.com/lutherping/RenamerX)** | 桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览 | Go · Wails · Vue 3 |
 | **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** | crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建 | Android · Kernel |
 | **[ncat-zh](https://github.com/lutherping/ncat-zh)** | Ncat 7.993SVN 中文汉化版：帮助、状态与错误提示全中文化，MinGW-w64 独立构建 | C · MinGW |
