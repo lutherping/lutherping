@@ -40,7 +40,6 @@
 | **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** | Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹 | Python |
 | **[漏洞报告](https://github.com/lutherping/CVE)** | 医院管理系统未授权 SQL 注入（CWE-89） | 安全研究 |
 
-> 🔒 = 私有仓库，链接仅作索引，外部访问不可见。
 
 ## 联系
 
