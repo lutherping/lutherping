@@ -25,21 +25,71 @@
 
 ## 精选项目
 
-| 项目 | 说明 | 技术栈 |
-| --- | --- | --- |
-| **[GOST Studio](https://github.com/lutherping/gostgui)** | GOST v3 全功能可视化桌面工作台：27 种 Handler × 36 种 Listener，命令行与可视化双向互转 | Go · Wails · Vue 3 |
-| **[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** | 4 网口工控机 + Proxmox VE：LVM-Thin 秒级克隆靶场、四色网口隔离、客户生产网三级硬熔断、离线驻场交付 | FastAPI · Vue 3 · Proxmox |
-| **[焰途智引](https://github.com/lutherping/yantu-zhijin)** | 智能火灾应急指挥系统：YOLOv5 火焰/烟雾实时识别、传感器融合、楼层态势大屏、应急语音播报 | YOLOv5 · Flask · Vue 3 |
-| **[安全实验平台](https://github.com/lutherping/safety-experiment-platform)** | Docker 在线靶场：DVWA / SQLi-Labs / Log4Shell 一键拉起，学习模式 + 攻防演练 + flag 判分 + 流量 AI 分析 | Vue 3 · PHP · Docker |
-| **[RenamerX](https://github.com/lutherping/RenamerX)** | 桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览 | Go · Wails · Vue 3 |
-| **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** | crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建 | Android · Kernel |
-| **[ncat-zh](https://github.com/lutherping/ncat-zh)** | Ncat 7.993SVN 中文汉化版：帮助、状态与错误提示全中文化，MinGW-w64 独立构建 | C · MinGW |
-| **[WebFace](https://github.com/lutherping/WebFace)** | 人脸识别智能点名系统：人员档案、摄像头与 RTSP 流、实时点名、考勤统计、AI 辅助 | Django · DRF · Channels · Vue 3 |
-| **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** | 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程 | Termux · Shell |
-| **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** | Android 免 root 一键安装 Kali Nethunter | Shell |
-| **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** | Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹 | Python |
-| **[漏洞报告](https://github.com/lutherping/CVE)** | 医院管理系统未授权 SQL 注入（CWE-89） | 安全研究 |
+<table border="0" cellspacing="0" cellpadding="10">
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/gostgui">GOST Studio</a></h3>
+<a href="https://github.com/lutherping/gostgui"><img src="https://opengraph.githubassets.com/1/lutherping/gostgui" width="100%" alt="GOST Studio"></a>
+<p align="center">GOST v3 全功能可视化桌面工作台：27 种 Handler × 36 种 Listener，命令行与可视化双向互转</p>
+<p align="center"><code>Go</code> <code>Wails</code> <code>Vue 3</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/drill-platform">便携式网络安全应急演练一体机</a></h3>
+<a href="https://github.com/lutherping/drill-platform"><img src="https://opengraph.githubassets.com/1/lutherping/drill-platform" width="100%" alt="drill-platform"></a>
+<p align="center">4 网口工控机 + Proxmox VE：LVM-Thin 秒级克隆靶场、四色网口隔离、客户生产网三级硬熔断、离线驻场交付</p>
+<p align="center"><code>FastAPI</code> <code>Vue 3</code> <code>Proxmox</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/yantu-zhijin">焰途智引</a></h3>
+<a href="https://github.com/lutherping/yantu-zhijin"><img src="https://opengraph.githubassets.com/1/lutherping/yantu-zhijin" width="100%" alt="焰途智引"></a>
+<p align="center">智能火灾应急指挥系统：YOLOv5 火焰/烟雾实时识别、传感器融合、楼层态势大屏、应急语音播报</p>
+<p align="center"><code>YOLOv5</code> <code>Flask</code> <code>Vue 3</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/safety-experiment-platform">安全实验平台</a></h3>
+<a href="https://github.com/lutherping/safety-experiment-platform"><img src="https://opengraph.githubassets.com/1/lutherping/safety-experiment-platform" width="100%" alt="安全实验平台"></a>
+<p align="center">Docker 在线靶场：DVWA / SQLi-Labs / Log4Shell 一键拉起，学习模式 + 攻防演练 + flag 判分 + 流量 AI 分析</p>
+<p align="center"><code>Vue 3</code> <code>PHP</code> <code>Docker</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/WebFace">WebFace</a></h3>
+<a href="https://github.com/lutherping/WebFace"><img src="https://opengraph.githubassets.com/1/lutherping/WebFace" width="100%" alt="WebFace"></a>
+<p align="center">人脸识别智能点名系统：人员档案、摄像头与 RTSP 流、实时点名、考勤统计、AI 辅助</p>
+<p align="center"><code>Django</code> <code>DRF</code> <code>Channels</code> <code>Vue 3</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/RenamerX">RenamerX</a></h3>
+<a href="https://github.com/lutherping/RenamerX"><img src="https://opengraph.githubassets.com/1/lutherping/RenamerX" width="100%" alt="RenamerX"></a>
+<p align="center">桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览</p>
+<p align="center"><code>Go</code> <code>Wails</code> <code>Vue 3</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/oneplus8t-crdroid11-sukisu">OnePlus 8T 内核构建</a></h3>
+<a href="https://github.com/lutherping/oneplus8t-crdroid11-sukisu"><img src="https://opengraph.githubassets.com/1/lutherping/oneplus8t-crdroid11-sukisu" width="100%" alt="OnePlus 8T"></a>
+<p align="center">crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建</p>
+<p align="center"><code>Android</code> <code>Kernel</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/ncat-zh">ncat-zh</a></h3>
+<a href="https://github.com/lutherping/ncat-zh"><img src="https://opengraph.githubassets.com/1/lutherping/ncat-zh" width="100%" alt="ncat-zh"></a>
+<p align="center">Ncat 7.993SVN 中文汉化版：帮助、状态与错误提示全中文化，MinGW-w64 独立构建</p>
+<p align="center"><code>C</code> <code>MinGW</code></p>
+</td>
+</tr>
+</table>
 
+### 更多项目
+
+- **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** —— 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程
+- **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** —— Android 免 root 一键安装 Kali Nethunter
+- **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** —— Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹
+- **[漏洞报告](https://github.com/lutherping/CVE)** —— 医院管理系统未授权 SQL 注入（CWE-89）
 
 ## 联系
 
