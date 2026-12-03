@@ -34,7 +34,7 @@
 | **[RenamerX](https://github.com/lutherping/RenamerX)** | 桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览 | Go · Wails · Vue 3 |
 | **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** | crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建 | Android · Kernel |
 | **[ncat-zh](https://github.com/lutherping/ncat-zh)** | Ncat 7.993SVN 中文汉化版：帮助、状态与错误提示全中文化，MinGW-w64 独立构建 | C · MinGW |
-| **[WebFace](https://github.com/lutherping/WebFace)** 🔒 | 人脸识别智能点名系统：人员档案、摄像头与 RTSP 流、实时点名、考勤统计、AI 辅助 | Django · DRF · Channels · Vue 3 |
+| **[WebFace](https://github.com/lutherping/WebFace)** | 人脸识别智能点名系统：人员档案、摄像头与 RTSP 流、实时点名、考勤统计、AI 辅助 | Django · DRF · Channels · Vue 3 |
 | **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** | 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程 | Termux · Shell |
 | **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** | Android 免 root 一键安装 Kali Nethunter | Shell |
 | **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** | Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹 | Python |
