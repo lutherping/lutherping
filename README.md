@@ -88,7 +88,6 @@
 ### 更多项目
 
 - **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** —— crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建
-
 - **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** —— 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程
 - **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** —— Android 免 root 一键安装 Kali Nethunter
 - **[Redis-unauthorized](https://github.com/lutherping/Redis-unauthorized)** —— Redis 未授权利用：写 SSH 公钥 / webshell / 计划任务与主从复制反弹
