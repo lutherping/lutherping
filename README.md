@@ -17,6 +17,7 @@
 ## 关于我
 
 - 🎓 毕业设计：**[便携式网络安全应急演练一体机](https://github.com/lutherping/drill-platform)** —— 4 网口工控机 + Proxmox VE，LVM-Thin 秒级克隆靶场、客户生产网三级硬熔断
+- 🔍 毕业设计：**[网络空间测绘指纹分析与语法生成系统](https://github.com/lutherping/zhiwen)** —— FastAPI + Vue 3，单/多站共性指纹挖掘、FOFA/Hunter/Quake/Shodan 四平台语法编译与全流程资产获取
 - 🔥 毕业设计：**[焰途智引](https://github.com/lutherping/yantu-zhijin)** —— YOLOv5 火焰/烟雾识别 + 物联网传感器的智能火灾应急指挥系统
 - 🧪 开源项目：**[安全实验平台](https://github.com/lutherping/safety-experiment-platform)** —— Docker 在线靶场，学习模式 + 攻防演练 + 流量 AI 分析
 - 🪤 研究 **AI 渗透 agent 与反制它的蜜罐** —— [ArtexPot](https://github.com/lutherping/ArtexPot) 的部署与实验
@@ -56,24 +57,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/lutherping/zhiwen">网络空间测绘指纹工作台 (zhiwen)</a></h3>
+<a href="https://github.com/lutherping/zhiwen"><img src="https://opengraph.githubassets.com/1/lutherping/zhiwen" width="100%" alt="zhiwen"></a>
+<p align="center">单/多站共性指纹挖掘、FOFA/Hunter/Quake/Shodan 四平台方言编译、ICP/企业关联与三段式全流程资产获取</p>
+<p align="center"><code>Python</code> <code>FastAPI</code> <code>Vue 3</code></p>
+</td>
+<td width="50%" valign="top">
 <h3 align="center"><a href="https://github.com/lutherping/WebFace">WebFace</a></h3>
 <a href="https://github.com/lutherping/WebFace"><img src="https://opengraph.githubassets.com/1/lutherping/WebFace" width="100%" alt="WebFace"></a>
 <p align="center">人脸识别智能点名系统：人员档案、摄像头与 RTSP 流、实时点名、考勤统计、AI 辅助</p>
 <p align="center"><code>Django</code> <code>DRF</code> <code>Channels</code> <code>Vue 3</code></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3 align="center"><a href="https://github.com/lutherping/RenamerX">RenamerX</a></h3>
 <a href="https://github.com/lutherping/RenamerX"><img src="https://opengraph.githubassets.com/1/lutherping/RenamerX" width="100%" alt="RenamerX"></a>
 <p align="center">桌面批量重命名工具：规则引擎、正则替换、自动编号、脚本扩展、实时预览</p>
 <p align="center"><code>Go</code> <code>Wails</code> <code>Vue 3</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/lutherping/oneplus8t-crdroid11-sukisu">OnePlus 8T 内核构建</a></h3>
-<a href="https://github.com/lutherping/oneplus8t-crdroid11-sukisu"><img src="https://opengraph.githubassets.com/1/lutherping/oneplus8t-crdroid11-sukisu" width="100%" alt="OnePlus 8T"></a>
-<p align="center">crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建</p>
-<p align="center"><code>Android</code> <code>Kernel</code></p>
 </td>
 <td width="50%" valign="top">
 <h3 align="center"><a href="https://github.com/lutherping/ncat-zh">ncat-zh</a></h3>
@@ -85,6 +86,8 @@
 </table>
 
 ### 更多项目
+
+- **[OnePlus 8T 内核构建](https://github.com/lutherping/oneplus8t-crdroid11-sukisu)** —— crDroid 11 + SukiSU-Ultra + SuSFS，GitHub Actions 自动构建
 
 - **[termux-claude-code](https://github.com/lutherping/termux-claude-code)** —— 在 Termux 上跑 Claude Code 并接 DeepSeek 的完整教程
 - **[termux-install-kali](https://github.com/lutherping/termux-install-kali)** —— Android 免 root 一键安装 Kali Nethunter
